@@ -1,6 +1,6 @@
 Welcome to the project-x-boilerplate wiki!
 
-My ultimate goal for this repo is to have source for a Web App, Android App, and Apple App that are all "speaking" with each other.
+My ultimate goal for this repo is to have source for a Web App, Android App, and Apple App that are all "speaking" with each other and have features that many apps will use like: User Authentication, an API, OAuth, Database querying, etc.
 
 The Project will be broken down into four directories: 
 
